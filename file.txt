@@ -3,3 +3,12 @@ git init
 git add .
 git commit -m "all code for git"
 git logg status
+git stash (for temp save any file if we want to move another branch).
+git pop (for unstash )
+git revert
+git status
+git branch
+git checkout branch-name
+git merge
+gir rebase
+
