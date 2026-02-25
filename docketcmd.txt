@@ -1,0 +1,15 @@
+docker --version
+docker run -it <container-name> -d ubuntu p 80:80
+docker ps
+docker images
+docker build -t myimage:1.0
+docker commit <cont-id> <image-name>
+docker rmi image_id
+docker image prune -a [remove all stopped container]
+docker exec -it container_id bash [go insisde the container]
+docker logs container_id
+docker logs -f container_id
+docker inspect container_id
+docker volume ls
+docker volume rm name
+docker run -v <source-dir>:<dest-dir> -d <cont-id>
